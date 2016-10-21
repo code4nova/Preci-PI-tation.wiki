@@ -1,4 +1,9 @@
-## Notes (10/13/2016)
+## 10/20/2016
+
+
+
+
+## 10/13/2016
 
 Running `read_values.py` revealed missing libraries, so we ran:
 
