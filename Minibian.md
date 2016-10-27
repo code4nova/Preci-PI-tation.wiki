@@ -5,5 +5,7 @@
 * Downloaded the latest image file from the website and unzipped it.
 * After determining that the microsd mounted as /dev/sdi1, I ran the following command from a root prompt
   inside the directory with the image:
-  > # dd if=2016-03-12-jessie-minibian.img of=/dev/sdi bs=4M
+  
+      # dd if=2016-03-12-jessie-minibian.img of=/dev/sdi bs=4M
+
 * Booted my Raspberry Pi 3 with this microsd card.
