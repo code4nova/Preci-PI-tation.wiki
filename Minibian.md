@@ -9,7 +9,7 @@
       # dd if=2016-03-12-jessie-minibian.img of=/dev/sdi bs=4M
 
 * Booted my Raspberry Pi 3 with this microsd card.
-* Then I installed and ran raspi-config with:
+* Then I installed and ran raspi-config with
 
       # apt-get update
       # apt-get dist-uprade
