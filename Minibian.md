@@ -15,4 +15,4 @@
       # apt-get install raspi-config
       # raspi-config
 
-* 
+* Next I followed the menus to resize the partition:
