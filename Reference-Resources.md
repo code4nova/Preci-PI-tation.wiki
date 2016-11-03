@@ -6,10 +6,10 @@
 * [Analog Inputs for Raspberry Pi Using the MCP3008](https://learn.adafruit.com/reading-a-analog-in-and-controlling-audio-volume-with-the-raspberry-pi/overview)
 * [Simple Soil Moisture Sensor – Arduino Project](http://www.electroschematics.com/6519/simple-soil-moisture-sensor-arduino-project)
 
-# Documentation Links for the Raspberry Pi
+# Docs for the Raspberry Pi
 
 * [Simple Guide to the RPi GPIO Header and Pins](http://www.raspberrypi-spy.co.uk/2012/06/simple-guide-to-the-rpi-gpio-header-and-pins)
 
-# Documentation Links for MCP3008 Analog to Digital Converter
+# Docs for MCP3008 Analog to Digital Converter
 
 * [MCP3008](https://learn.adafruit.com/raspberry-pi-analog-to-digital-converters/mcp3008)
